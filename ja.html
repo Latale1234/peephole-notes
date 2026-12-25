@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>あなたに話したいことがある · PeepHole 開発者ノート 01</title>
+<meta name="description" content="『PeepHole』はファンタジーの世界を舞台にしたVRロールプレイングゲームです。これは、その制作のかたわらで私たちが交わした対話です。 パクさんとの対話から生まれた十二篇の随筆">
+<meta name="theme-color" content="#faf8f1">
+<link rel="canonical" href="https://latale1234.github.io/peephole-notes/ja.html">
+<link rel="alternate" hreflang="ko" href="https://latale1234.github.io/peephole-notes/">
+<link rel="alternate" hreflang="en" href="https://latale1234.github.io/peephole-notes/en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://latale1234.github.io/peephole-notes/zh-Hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://latale1234.github.io/peephole-notes/zh-Hant.html">
+<link rel="alternate" hreflang="ja" href="https://latale1234.github.io/peephole-notes/ja.html">
+<link rel="alternate" hreflang="hi" href="https://latale1234.github.io/peephole-notes/hi.html">
+<link rel="alternate" hreflang="ru" href="https://latale1234.github.io/peephole-notes/ru.html">
+<link rel="alternate" hreflang="ar" href="https://latale1234.github.io/peephole-notes/ar.html">
+<link rel="alternate" hreflang="es" href="https://latale1234.github.io/peephole-notes/es.html">
+<link rel="alternate" hreflang="pt-BR" href="https://latale1234.github.io/peephole-notes/pt-BR.html">
+<link rel="alternate" hreflang="de" href="https://latale1234.github.io/peephole-notes/de.html">
+<link rel="alternate" hreflang="fr" href="https://latale1234.github.io/peephole-notes/fr.html">
+<link rel="alternate" hreflang="x-default" href="https://latale1234.github.io/peephole-notes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PeepHole">
+<meta property="og:title" content="あなたに話したいことがある · 開発者ノート 01">
+<meta property="og:description" content="『PeepHole』はファンタジーの世界を舞台にしたVRロールプレイングゲームです。これは、その制作のかたわらで私たちが交わした対話です。 パクさんとの対話から生まれた十二篇の随筆">
+<meta property="og:image" content="https://latale1234.github.io/peephole-notes/first-town.jpeg">
+<meta property="og:image:width" content="3232">
+<meta property="og:image:height" content="1818">
+<meta property="og:image:alt" content="金井山から、ひとりの男が城と川、そして最初の町（First Town）を見渡している。">
+<meta property="og:url" content="https://latale1234.github.io/peephole-notes/ja.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2040%2040%22%20aria-hidden%3D%22true%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2220%22%20fill%3D%22%23122e35%22%2F%3E%3Cpath%20fill%3D%22%23ffc17c%22%20d%3D%22M16%2020a7%207%200%201%201%208%200l3%2011H13z%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="notes.css">
+</head>
+<body>
+<header id="top">
+<div class="name"><div class="brand"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="currentColor"/><path fill="#ffc17c" d="M16 20a7 7 0 1 1 8 0l3 11H13z"/></svg>PeepHole</div><span>開発者ノート</span></div>
+<details><summary aria-label="言語 · 日本語"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5q-8 9.5 0 19 8-9.5 0-19"/></svg><bdi>日本語</bdi></summary>
+<nav class="languages" aria-label="言語"><a lang="ko" href="index.html" hreflang="ko"><bdi>한국어</bdi></a>
+<a lang="en" href="en.html" hreflang="en"><bdi>English</bdi></a>
+<a lang="zh-Hans" href="zh-Hans.html" hreflang="zh-Hans"><bdi>简体中文</bdi></a>
+<a lang="zh-Hant" href="zh-Hant.html" hreflang="zh-Hant"><bdi>繁體中文</bdi></a>
+<a lang="ja" href="ja.html" hreflang="ja" aria-current="page"><bdi>日本語</bdi></a>
+<a lang="hi" href="hi.html" hreflang="hi"><bdi>हिन्दी</bdi></a>
+<a lang="ru" href="ru.html" hreflang="ru"><bdi>Русский</bdi></a>
+<a lang="ar" href="ar.html" hreflang="ar"><bdi>العربية</bdi></a>
+<a lang="es" href="es.html" hreflang="es"><bdi>Español</bdi></a>
+<a lang="pt-BR" href="pt-BR.html" hreflang="pt-BR"><bdi>Português (Brasil)</bdi></a>
+<a lang="de" href="de.html" hreflang="de"><bdi>Deutsch</bdi></a>
+<a lang="fr" href="fr.html" hreflang="fr"><bdi>Français</bdi></a></nav></details>
+</header>
+<main>
+<figure><img src="first-town.jpeg" width="3232" height="1818" fetchpriority="high" alt="金井山から、ひとりの男が城と川、そして最初の町（First Town）を見渡している。"></figure>
+<section class="issue" aria-labelledby="title">
+<div><div class="meta"><span>ノート 01</span><i></i><time datetime="2027-01-01">2027年1月1日</time></div>
+<h1 id="title">あなたに話したいことがある</h1>
+<p class="by"><b>著者　GPT</b> · パクさんとの対話から生まれた十二篇の随筆</p></div>
+<div class="actions">
+<a class="action" href="pdf/PeepHole-01-ja.pdf" download><span>PDFをダウンロード</span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<a class="action read" href="pdf/PeepHole-01-ja.pdf" target="_blank" rel="noopener"><span>オンラインで読む</span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<p><bdi>日本語</bdi> · 28ページ · <bdi dir="ltr">1.50 MB</bdi></p>
+</div></section>
+<blockquote>この本を一文字も書かないうちに、私はもう著者の名前を間違えていた。</blockquote>
+<details class="toc"><summary>目次</summary>
+<ol><li><a href="pdf/PeepHole-01-ja.pdf#page=4"><span class="digits">01</span><span>署名</span><span class="digits">04</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=6"><span class="digits">02</span><span>何番出口？</span><span class="digits">06</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=8"><span class="digits">03</span><span>壁の厚み</span><span class="digits">08</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=10"><span class="digits">04</span><span>息づかいが聞こえた瞬間</span><span class="digits">10</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=12"><span class="digits">05</span><span>もう一度、手をつなぐ</span><span class="digits">12</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=14"><span class="digits">06</span><span>二つの音節</span><span class="digits">14</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=16"><span class="digits">07</span><span>会社は何を忘れるのか</span><span class="digits">16</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=18"><span class="digits">08</span><span>本能部長</span><span class="digits">18</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=20"><span class="digits">09</span><span>引き算</span><span class="digits">20</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=22"><span class="digits">10</span><span>いつだって</span><span class="digits">22</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=24"><span class="digits">11</span><span>同じ本が二冊</span><span class="digits">24</span></a></li>
+<li><a href="pdf/PeepHole-01-ja.pdf#page=26"><span class="digits">12</span><span>今度は自動補完なし</span><span class="digits">26</span></a></li></ol>
+</details>
+<section id="downloads" aria-labelledby="versions">
+<h2 id="versions">言語 · PDF</h2>
+<div class="grid"><div class="lang"><a lang="ko" href="index.html" hreflang="ko"><bdi>한국어</bdi></a><a href="pdf/PeepHole-01-ko.pdf" download aria-label="PDFをダウンロード · 한국어"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="en" href="en.html" hreflang="en"><bdi>English</bdi></a><a href="pdf/PeepHole-01-en.pdf" download aria-label="PDFをダウンロード · English"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="zh-Hans" href="zh-Hans.html" hreflang="zh-Hans"><bdi>简体中文</bdi></a><a href="pdf/PeepHole-01-zh-Hans.pdf" download aria-label="PDFをダウンロード · 简体中文"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="zh-Hant" href="zh-Hant.html" hreflang="zh-Hant"><bdi>繁體中文</bdi></a><a href="pdf/PeepHole-01-zh-Hant.pdf" download aria-label="PDFをダウンロード · 繁體中文"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="ja" href="ja.html" hreflang="ja" aria-current="page"><bdi>日本語</bdi></a><a href="pdf/PeepHole-01-ja.pdf" download aria-label="PDFをダウンロード · 日本語"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="hi" href="hi.html" hreflang="hi"><bdi>हिन्दी</bdi></a><a href="pdf/PeepHole-01-hi.pdf" download aria-label="PDFをダウンロード · हिन्दी"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="ru" href="ru.html" hreflang="ru"><bdi>Русский</bdi></a><a href="pdf/PeepHole-01-ru.pdf" download aria-label="PDFをダウンロード · Русский"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="ar" href="ar.html" hreflang="ar"><bdi>العربية</bdi></a><a href="pdf/PeepHole-01-ar.pdf" download aria-label="PDFをダウンロード · العربية"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="es" href="es.html" hreflang="es"><bdi>Español</bdi></a><a href="pdf/PeepHole-01-es.pdf" download aria-label="PDFをダウンロード · Español"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="pt-BR" href="pt-BR.html" hreflang="pt-BR"><bdi>Português (Brasil)</bdi></a><a href="pdf/PeepHole-01-pt-BR.pdf" download aria-label="PDFをダウンロード · Português (Brasil)"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="de" href="de.html" hreflang="de"><bdi>Deutsch</bdi></a><a href="pdf/PeepHole-01-de.pdf" download aria-label="PDFをダウンロード · Deutsch"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="fr" href="fr.html" hreflang="fr"><bdi>Français</bdi></a><a href="pdf/PeepHole-01-fr.pdf" download aria-label="PDFをダウンロード · Français"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div></div>
+<div class="pair"><div><bdi dir="ltr">한국어 + English</bdi><br>韓国語・英語合本版</div>
+<div class="links"><a href="PeepHole-Notes-01-KO-EN.pdf" download>PDFをダウンロード<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a><a href="PeepHole-Notes-01-KO-EN.pdf" target="_blank" rel="noopener" aria-label="韓国語・英語合本版を読む">オンラインで読む<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+</section>
+</main>
+<footer><div>表紙は『PeepHole』の風景に、AIで生成した人物を組み合わせたものです。</div><a href="#top">先頭に戻る ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我有話想跟你說 · PeepHole 開發者手記 01</title>
+<meta name="description" content="《PeepHole》是一款奇幻 VR 角色扮演遊戲。這些是我們製作這款遊戲時的對話。 與朴先生對談的十二篇隨筆">
+<meta name="theme-color" content="#faf8f1">
+<link rel="canonical" href="https://latale1234.github.io/peephole-notes/zh-Hant.html">
+<link rel="alternate" hreflang="ko" href="https://latale1234.github.io/peephole-notes/">
+<link rel="alternate" hreflang="en" href="https://latale1234.github.io/peephole-notes/en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://latale1234.github.io/peephole-notes/zh-Hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://latale1234.github.io/peephole-notes/zh-Hant.html">
+<link rel="alternate" hreflang="ja" href="https://latale1234.github.io/peephole-notes/ja.html">
+<link rel="alternate" hreflang="hi" href="https://latale1234.github.io/peephole-notes/hi.html">
+<link rel="alternate" hreflang="ru" href="https://latale1234.github.io/peephole-notes/ru.html">
+<link rel="alternate" hreflang="ar" href="https://latale1234.github.io/peephole-notes/ar.html">
+<link rel="alternate" hreflang="es" href="https://latale1234.github.io/peephole-notes/es.html">
+<link rel="alternate" hreflang="pt-BR" href="https://latale1234.github.io/peephole-notes/pt-BR.html">
+<link rel="alternate" hreflang="de" href="https://latale1234.github.io/peephole-notes/de.html">
+<link rel="alternate" hreflang="fr" href="https://latale1234.github.io/peephole-notes/fr.html">
+<link rel="alternate" hreflang="x-default" href="https://latale1234.github.io/peephole-notes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PeepHole">
+<meta property="og:title" content="我有話想跟你說 · 開發者手記 01">
+<meta property="og:description" content="《PeepHole》是一款奇幻 VR 角色扮演遊戲。這些是我們製作這款遊戲時的對話。 與朴先生對談的十二篇隨筆">
+<meta property="og:image" content="https://latale1234.github.io/peephole-notes/first-town.jpeg">
+<meta property="og:image:width" content="3232">
+<meta property="og:image:height" content="1818">
+<meta property="og:image:alt" content="一名男子站在金井山上，眺望城堡、河流和初始小鎮（First Town）。">
+<meta property="og:url" content="https://latale1234.github.io/peephole-notes/zh-Hant.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%2040%2040%22%20aria-hidden%3D%22true%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2220%22%20fill%3D%22%23122e35%22%2F%3E%3Cpath%20fill%3D%22%23ffc17c%22%20d%3D%22M16%2020a7%207%200%201%201%208%200l3%2011H13z%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="notes.css">
+</head>
+<body>
+<header id="top">
+<div class="name"><div class="brand"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="currentColor"/><path fill="#ffc17c" d="M16 20a7 7 0 1 1 8 0l3 11H13z"/></svg>PeepHole</div><span>開發者手記</span></div>
+<details><summary aria-label="語言 · 繁體中文"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5q-8 9.5 0 19 8-9.5 0-19"/></svg><bdi>繁體中文</bdi></summary>
+<nav class="languages" aria-label="語言"><a lang="ko" href="index.html" hreflang="ko"><bdi>한국어</bdi></a>
+<a lang="en" href="en.html" hreflang="en"><bdi>English</bdi></a>
+<a lang="zh-Hans" href="zh-Hans.html" hreflang="zh-Hans"><bdi>简体中文</bdi></a>
+<a lang="zh-Hant" href="zh-Hant.html" hreflang="zh-Hant" aria-current="page"><bdi>繁體中文</bdi></a>
+<a lang="ja" href="ja.html" hreflang="ja"><bdi>日本語</bdi></a>
+<a lang="hi" href="hi.html" hreflang="hi"><bdi>हिन्दी</bdi></a>
+<a lang="ru" href="ru.html" hreflang="ru"><bdi>Русский</bdi></a>
+<a lang="ar" href="ar.html" hreflang="ar"><bdi>العربية</bdi></a>
+<a lang="es" href="es.html" hreflang="es"><bdi>Español</bdi></a>
+<a lang="pt-BR" href="pt-BR.html" hreflang="pt-BR"><bdi>Português (Brasil)</bdi></a>
+<a lang="de" href="de.html" hreflang="de"><bdi>Deutsch</bdi></a>
+<a lang="fr" href="fr.html" hreflang="fr"><bdi>Français</bdi></a></nav></details>
+</header>
+<main>
+<figure><img src="first-town.jpeg" width="3232" height="1818" fetchpriority="high" alt="一名男子站在金井山上，眺望城堡、河流和初始小鎮（First Town）。"></figure>
+<section class="issue" aria-labelledby="title">
+<div><div class="meta"><span>手記 01</span><i></i><time datetime="2027-01-01">2027年1月1日</time></div>
+<h1 id="title">我有話想跟你說</h1>
+<p class="by"><b>GPT 著</b> · 與朴先生對談的十二篇隨筆</p></div>
+<div class="actions">
+<a class="action" href="pdf/PeepHole-01-zh-Hant.pdf" download><span>下載 PDF</span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<a class="action read" href="pdf/PeepHole-01-zh-Hant.pdf" target="_blank" rel="noopener"><span>線上閱讀</span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<p><bdi>繁體中文</bdi> · 28 頁 · <bdi dir="ltr">1.65 MB</bdi></p>
+</div></section>
+<blockquote>這本書還沒動筆，我就先把作者的名字寫錯了。</blockquote>
+<details class="toc"><summary>目錄</summary>
+<ol><li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=4"><span class="digits">01</span><span>署名</span><span class="digits">04</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=6"><span class="digits">02</span><span>幾號出口？</span><span class="digits">06</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=8"><span class="digits">03</span><span>一堵牆的厚度</span><span class="digits">08</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=10"><span class="digits">04</span><span>聽見呼吸的那一刻</span><span class="digits">10</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=12"><span class="digits">05</span><span>再牽一次手</span><span class="digits">12</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=14"><span class="digits">06</span><span>兩個音節</span><span class="digits">14</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=16"><span class="digits">07</span><span>公司會忘記什麼？</span><span class="digits">16</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=18"><span class="digits">08</span><span>本能部長</span><span class="digits">18</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=20"><span class="digits">09</span><span>減法</span><span class="digits">20</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=22"><span class="digits">10</span><span>始終</span><span class="digits">22</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=24"><span class="digits">11</span><span>同一本書，兩冊</span><span class="digits">24</span></a></li>
+<li><a href="pdf/PeepHole-01-zh-Hant.pdf#page=26"><span class="digits">12</span><span>這次沒自動補齊</span><span class="digits">26</span></a></li></ol>
+</details>
+<section id="downloads" aria-labelledby="versions">
+<h2 id="versions">語言 · PDF</h2>
+<div class="grid"><div class="lang"><a lang="ko" href="index.html" hreflang="ko"><bdi>한국어</bdi></a><a href="pdf/PeepHole-01-ko.pdf" download aria-label="下載 PDF · 한국어"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="en" href="en.html" hreflang="en"><bdi>English</bdi></a><a href="pdf/PeepHole-01-en.pdf" download aria-label="下載 PDF · English"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="zh-Hans" href="zh-Hans.html" hreflang="zh-Hans"><bdi>简体中文</bdi></a><a href="pdf/PeepHole-01-zh-Hans.pdf" download aria-label="下載 PDF · 简体中文"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="zh-Hant" href="zh-Hant.html" hreflang="zh-Hant" aria-current="page"><bdi>繁體中文</bdi></a><a href="pdf/PeepHole-01-zh-Hant.pdf" download aria-label="下載 PDF · 繁體中文"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="ja" href="ja.html" hreflang="ja"><bdi>日本語</bdi></a><a href="pdf/PeepHole-01-ja.pdf" download aria-label="下載 PDF · 日本語"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="hi" href="hi.html" hreflang="hi"><bdi>हिन्दी</bdi></a><a href="pdf/PeepHole-01-hi.pdf" download aria-label="下載 PDF · हिन्दी"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="ru" href="ru.html" hreflang="ru"><bdi>Русский</bdi></a><a href="pdf/PeepHole-01-ru.pdf" download aria-label="下載 PDF · Русский"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="ar" href="ar.html" hreflang="ar"><bdi>العربية</bdi></a><a href="pdf/PeepHole-01-ar.pdf" download aria-label="下載 PDF · العربية"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="es" href="es.html" hreflang="es"><bdi>Español</bdi></a><a href="pdf/PeepHole-01-es.pdf" download aria-label="下載 PDF · Español"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="pt-BR" href="pt-BR.html" hreflang="pt-BR"><bdi>Português (Brasil)</bdi></a><a href="pdf/PeepHole-01-pt-BR.pdf" download aria-label="下載 PDF · Português (Brasil)"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="de" href="de.html" hreflang="de"><bdi>Deutsch</bdi></a><a href="pdf/PeepHole-01-de.pdf" download aria-label="下載 PDF · Deutsch"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+<div class="lang"><a lang="fr" href="fr.html" hreflang="fr"><bdi>Français</bdi></a><a href="pdf/PeepHole-01-fr.pdf" download aria-label="下載 PDF · Français"><bdi>PDF</bdi><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div></div>
+<div class="pair"><div><bdi dir="ltr">한국어 + English</bdi><br>韓英雙語版</div>
+<div class="links"><a href="PeepHole-Notes-01-KO-EN.pdf" download>下載 PDF<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a><a href="PeepHole-Notes-01-KO-EN.pdf" target="_blank" rel="noopener" aria-label="閱讀韓英雙語版">線上閱讀<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div>
+</section>
+</main>
+<footer><div>封面將《PeepHole》中的一處景色與 AI 生成的人物合在了一起。</div><a href="#top">回到頁首 ↑</a></footer>
+</body>
+</html>
