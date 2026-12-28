@@ -42,9 +42,15 @@ h2 .version:lang(ko){letter-spacing:-.045em}
 .dedication .second{margin-top:.55em}
 .phrase{white-space:nowrap}
 .brand{font-family:Georgia,serif;font-weight:700;letter-spacing:-.036em;direction:ltr;unicode-bidi:isolate}
-/* Body paragraphs in both languages. Preserve cover, headings, dialogue, inset lists and notes. */
+/* Body paragraphs in both languages. Preserve cover, headings, dialogue, and inset lists. */
 .story p.block>.version[lang="ko"]{text-indent:1em}
 .story p.block>.version[lang="en"]{text-indent:.85em}
+/* The reader's note has the same paragraph treatment in print and on the web. */
+:is(.note-body,.after) p.block>.version{text-indent:1em}
+:is(.note-body,.after) p.block>.version:not(:lang(ko),:lang(ja),:lang(zh)){text-indent:.85em}
+.opening-invite .invite-start{color:var(--green);font:600 14px/44px "Segoe UI",Arial,sans-serif;display:block;white-space:nowrap;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;letter-spacing:.012em;margin:-12px 0;padding:0 4px}
+.opening-invite .invite-start:hover{color:var(--red)}
+.cover .opening-invite .invite-start{font-size:16px;line-height:34px;margin:-7px 0}
 :root{background:#eae8e1;scroll-padding-top:72px}
 body{max-width:880px;margin:auto;box-shadow:0 0 32px #192f3610}
 .pagetools{z-index:9;position:sticky;top:0;height:54px;display:flex;align-items:center;justify-content:space-between;gap:4px;padding-inline:clamp(6px,3%,24px);font:600 14px/1.3 var(--sans);background:#fbf8f0fa;border-bottom:1px solid var(--line);transition:transform .2s ease}
